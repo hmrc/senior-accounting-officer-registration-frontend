@@ -46,7 +46,7 @@ registration.dashboard.title = Cofrestrwch eich cwmni enwebedig
 registration.dashboard.heading = Cofrestrwch eich cwmni enwebedig
 
 registration.dashboard.p1 = Dewiswch y cwmni yn y DU a fydd yn cyflwyno hysbysiadau a thystysgrifau’r SAO ar gyfer y cwmnïau yn eich grŵp. Dyma’ch cwmni enwebedig.
-registration.dashboard.p2 = Dim ond unwaith y mae angen i chi gofrestru ar gyfer eich sefydliad. Os oes gan eich sefydliad fwy nag un SAO, gallwch ddefnyddio’r un cyfrif ar gyfer pob SAO neu gofrestru ar wahân er mwyn creu cyfrif gwahanol ar gyfer pob un.
+registration.dashboard.p2 = Dim ond unwaith y mae angen i chi gofrestru ar gyfer eich grŵp. Os oes gan eich grŵp fwy nag un SAO, gallwch ddefnyddio’r un cyfrif ar gyfer pob SAO neu gofrestru ar wahân ar gyfer pob un.
 
 registration.dashboard.row.company = Nodwch fanylion eich cwmni enwebedig
 registration.dashboard.row.contacts = Nodwch eich manylion cyswllt
