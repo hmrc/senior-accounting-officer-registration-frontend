@@ -99,7 +99,7 @@ contactEmail.second.hint = Byddwn ni’n defnyddio hyn er mwyn anfon cadarnhad a
 contactEmail.checkYourAnswersLabel = Cyfeiriad e-bost
 contactEmail.error.required = Nodwch gyfeiriad e-bost y person neu’r tîm
 contactEmail.error.length = Mae’n rhaid i’r cyfeiriad e-bost fod yn 254 o gymeriadau neu lai
-contactEmail.error.format = Mae’n rhaid i’r cyfeiriad e-bost fod yn y fformat cywir, er enghraifft enw@enghraifft.com
+contactEmail.error.format = Mae’n rhaid i’r cyfeiriad e-bost fod yn y fformat cywir, er enghraifft enw@enghraifft.com
 contactEmail.change.first.hidden = cyfeiriad e-bost y cyswllt cyntaf
 contactEmail.change.second.hidden = cyfeiriad e-bost yr ail gyswllt
 
