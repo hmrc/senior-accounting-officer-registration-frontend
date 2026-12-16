@@ -45,7 +45,7 @@ class GrsServiceSpec extends SpecBase with GuiceOneAppPerSuite with EitherValues
         continueUrl = "http://localhost:10057/senior-accounting-officer/registration/business-match/result",
         businessVerificationCheck = false,
         deskProServiceId = "senior-accounting-officer-registration-frontend",
-        signOutUrl = "http://localhost:10057/senior-accounting-officer/registration/account/sign-out-survey",
+        signOutUrl = "http://localhost:10057/senior-accounting-officer/registration/account/sign-out",
         regime = "DSAO",
         accessibilityUrl =
           "http://localhost:12346/accessibility-statement/senior-accounting-officer/registration?referrerUrl=%2F&useServiceNavigation",
@@ -61,7 +61,7 @@ class GrsServiceSpec extends SpecBase with GuiceOneAppPerSuite with EitherValues
         continueUrl = "/senior-accounting-officer/registration/business-match/result",
         businessVerificationCheck = false,
         deskProServiceId = "senior-accounting-officer-registration-frontend",
-        signOutUrl = "/senior-accounting-officer/registration/account/sign-out-survey",
+        signOutUrl = "/senior-accounting-officer/registration/account/sign-out",
         regime = "DSAO",
         accessibilityUrl =
           "/accessibility-statement/senior-accounting-officer/registration?referrerUrl=%2F&useServiceNavigation",
