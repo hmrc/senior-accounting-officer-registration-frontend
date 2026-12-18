@@ -7,7 +7,7 @@ site.no = Na
 site.yes = Iawn
 site.continue = Parhau
 site.start = Dechrau nawr
-site.startAgain = Start again
+site.startAgain = Dechrau eto
 site.signIn = Mewngofnodi
 site.govuk = GOV.UK
 
@@ -27,13 +27,13 @@ error.title.prefix = Gwall:
 error.prefix = Gwall
 error.summary.title = Mae problem wedi codi
 
-journeyRecovery.continue.title = Error: Sorry, there is a problem with the service
-journeyRecovery.continue.heading = Sorry, there is a problem with the service
-journeyRecovery.continue.guidance = We were unable to access your data due to a technical problem.
-journeyRecovery.startAgain.title = Error: Sorry, there is a problem with the service
-journeyRecovery.startAgain.heading = Sorry, there is a problem with the service
-journeyRecovery.startAgain.guidance = We were unable to access your data due to a technical problem.
-journeyRecovery.section.registration = Registration
+journeyRecovery.continue.title = Gwall: Mae’n ddrwg gennym – mae problem gyda’r gwasanaeth
+journeyRecovery.continue.heading = Mae’n ddrwg gennym – mae problem gyda’r gwasanaeth
+journeyRecovery.continue.guidance = Ni allem gael mynediad at eich data oherwydd problem dechnegol.
+journeyRecovery.startAgain.title = Gwall: Mae’n ddrwg gennym – mae problem gyda’r gwasanaeth
+journeyRecovery.startAgain.heading = Mae’n ddrwg gennym – mae problem gyda’r gwasanaeth
+journeyRecovery.startAgain.guidance = Ni allem gael mynediad at eich data oherwydd problem dechnegol.
+journeyRecovery.section.registration = Cofrestriad
 
 signedOut.title = For your security, we signed you out
 signedOut.heading = For your security, we signed you out
@@ -162,16 +162,16 @@ standardUserCannotAccessService.paragraph1 = You’ve signed in using your organ
 standardUserCannotAccessService.paragraph2 = If you need to register, {0} that has the administrator role, or ask an administrator to add you as a team member with the administrator role
 standardUserCannotAccessService.signIn.linkText = sign in using an organisation Government Gateway ID
 
-pageNotFound.title = Error: Page not found
-pageNotFound.heading = Page not found
-pageNotFound.paragraph1 = If you typed the web address, check it is correct.
-pageNotFound.paragraph2 = If you pasted the web address, check you copied the entire address.
-pageNotFound.paragraph3WithLink = If the web address is correct or you selected a link or button, contact your Customer Compliance Manager (CCM) if you have one, or email <a href="mailto:wmbc.saomailbox@hmrc.gov.uk" class="govuk-link">wmbc.saomailbox@hmrc.gov.uk</a> for support.
+pageNotFound.title = Error: Heb ddod o hyd i’r dudalen
+pageNotFound.heading = Heb ddod o hyd i’r dudalen
+pageNotFound.paragraph1 = Os gwnaethoch deipio’r cyfeiriad gwe, gwiriwch ei fod yn gywir.
+pageNotFound.paragraph2 = Os gwnaethoch ludo’r cyfeiriad gwe, gwiriwch eich bod wedi copïo’r cyfeiriad yn llawn.
+pageNotFound.paragraph3WithLink = Os yw cyfeiriad y wefan yn gywir neu os ydych wedi dewis cysylltiad neu fotwm, cysylltwch â’ch Rheolwr Cydymffurfiad Cwsmeriaid (CCM) os oes gennych un, neu e-bostiwch <a href="mailto:wmbc.saomailbox@hmrc.gov.uk" class="govuk-link">wmbc.saomailbox@hmrc.gov.uk</a> am gymorth.
 
-unexpectedError.title = Error: Sorry, there is a problem with the service
-unexpectedError.heading = Sorry, there is a problem with the service
-unexpectedError.paragraph1 = Try again later.
-unexpectedError.paragraph2WithLink = Contact your Customer Compliance Manager (CCM) if you have one, or email <a href="mailto:wmbc.saomailbox@hmrc.gov.uk" class="govuk-link">wmbc.saomailbox@hmrc.gov.uk</a> for support.
+unexpectedError.title = Error: Mae’n ddrwg gennym – mae problem gyda’r gwasanaeth
+unexpectedError.heading = Mae’n ddrwg gennym – mae problem gyda’r gwasanaeth
+unexpectedError.paragraph1 = Rhowch gynnig arall arni yn nes ymlaen.
+unexpectedError.paragraph2WithLink = Os yw’r broblem yn parhau, defnyddiwch y cysylltiad isod i gael cymorth.
 
 ########## private beta only content
 
