@@ -42,7 +42,7 @@ class GrsService @Inject() (
       continueUrl = continueUrl,
       businessVerificationCheck = false,
       deskProServiceId = appConfig.contactFormServiceIdentifier,
-      signOutUrl = appConfig.prependHost(controllers.auth.routes.AuthController.signOut()),
+      signOutUrl = appConfig.prependHost(controllers.auth.routes.AuthController.signOutNoSurvey()),
       regime = "DSAO",
       accessibilityUrl = accessibilityStatementConfig.url.get,
       labels = ServiceLabels(en = messagesApi.preferred(Seq(Lang("en"))).messages("service.name"))
