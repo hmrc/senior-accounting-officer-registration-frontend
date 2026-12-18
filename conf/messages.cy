@@ -162,13 +162,13 @@ standardUserCannotAccessService.paragraph1 = You’ve signed in using your organ
 standardUserCannotAccessService.paragraph2 = If you need to register, {0} that has the administrator role, or ask an administrator to add you as a team member with the administrator role
 standardUserCannotAccessService.signIn.linkText = sign in using an organisation Government Gateway ID
 
-pageNotFound.title = Error: Heb ddod o hyd i’r dudalen
+pageNotFound.title = Gwall: Heb ddod o hyd i’r dudalen
 pageNotFound.heading = Heb ddod o hyd i’r dudalen
 pageNotFound.paragraph1 = Os gwnaethoch deipio’r cyfeiriad gwe, gwiriwch ei fod yn gywir.
 pageNotFound.paragraph2 = Os gwnaethoch ludo’r cyfeiriad gwe, gwiriwch eich bod wedi copïo’r cyfeiriad yn llawn.
 pageNotFound.paragraph3WithLink = Os yw cyfeiriad y wefan yn gywir neu os ydych wedi dewis cysylltiad neu fotwm, cysylltwch â’ch Rheolwr Cydymffurfiad Cwsmeriaid (CCM) os oes gennych un, neu e-bostiwch <a href="mailto:wmbc.saomailbox@hmrc.gov.uk" class="govuk-link">wmbc.saomailbox@hmrc.gov.uk</a> am gymorth.
 
-unexpectedError.title = Error: Mae’n ddrwg gennym – mae problem gyda’r gwasanaeth
+unexpectedError.title = Gwall: Mae’n ddrwg gennym – mae problem gyda’r gwasanaeth
 unexpectedError.heading = Mae’n ddrwg gennym – mae problem gyda’r gwasanaeth
 unexpectedError.paragraph1 = Rhowch gynnig arall arni yn nes ymlaen.
 unexpectedError.paragraph2WithLink = Os yw’r broblem yn parhau, defnyddiwch y cysylltiad isod i gael cymorth.
