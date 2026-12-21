@@ -16,6 +16,7 @@
 
 package models.registration
 
+import play.api.libs.json.JsString
 import play.api.libs.json.{Json, Writes}
 
 final case class NominatedCompany(name: String, utr: String, crn: String)
@@ -34,9 +35,18 @@ final case class SignUpRequest(
     etmpSafeId: String,
     nominatedCompany: NominatedCompany,
     contacts: List[Contact],
-    idempotencyKey: Option[String]
+    idempotencyKey: Option[String],
+    language: SignUpLanguage
 )
 
 object SignUpRequest {
   given Writes[SignUpRequest] = Json.writes
+}
+
+enum SignUpLanguage {
+  case English, Welsh
+}
+
+object SignUpLanguage {
+  given Writes[SignUpLanguage] = Writes[SignUpLanguage](r => JsString(r.toString))
 }

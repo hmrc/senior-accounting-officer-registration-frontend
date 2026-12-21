@@ -21,6 +21,7 @@ import models.UserAnswers
 import models.registration.*
 import pages.*
 import play.api.i18n.Lang.logger
+import play.api.i18n.Messages
 import play.api.libs.json.Json
 import repositories.SessionRepository
 import services.SignUpService.*
@@ -40,11 +41,11 @@ class SignUpService @Inject() (
     repository: SessionRepository
 )(using ExecutionContext) {
 
-  def submit(userAnswers: UserAnswers)(using HeaderCarrier): Future[SignUpResult] =
+  def submit(userAnswers: UserAnswers)(using HeaderCarrier, Messages): Future[SignUpResult] =
     mapRequest(userAnswers, idempotencyKey = None)
       .fold(Future.successful(InsufficientUserAnswers))(callSignUp)
 
-  def submitWithFaultTolerance(userAnswers: UserAnswers)(using HeaderCarrier): Future[SignUpResult] = {
+  def submitWithFaultTolerance(userAnswers: UserAnswers)(using HeaderCarrier, Messages): Future[SignUpResult] = {
     getIdempotencyKey(userAnswers).flatMap { idempotencyKey =>
       mapRequest(userAnswers, Some(idempotencyKey))
         .fold(Future.successful(InsufficientUserAnswers))(callSignUpWithFaultTolerance)
@@ -54,7 +55,9 @@ class SignUpService @Inject() (
   def getRegistrationState(idempotencyKey: String, userId: String)(using HeaderCarrier): Future[SignUpResult] =
     callGetRegistrationState(idempotencyKey, userId)
 
-  private def mapRequest(userAnswers: UserAnswers, idempotencyKey: Option[String]): Option[SignUpRequest] =
+  private def mapRequest(userAnswers: UserAnswers, idempotencyKey: Option[String])(using
+      messages: Messages
+  ): Option[SignUpRequest] =
     for {
       companyDetails <- userAnswers.get(CompanyDetailsPage)
       contacts       <- getContacts(userAnswers)
@@ -66,7 +69,8 @@ class SignUpService @Inject() (
         utr = companyDetails.ctUtr
       ),
       contacts = contacts,
-      idempotencyKey = idempotencyKey
+      idempotencyKey = idempotencyKey,
+      language = messages.toSignUpLanguage
     )
 
   private def getContacts(userAnswers: UserAnswers): Option[List[Contact]] = {
@@ -161,5 +165,11 @@ object SignUpService {
     case AlreadyRegistered                    extends SignUpResult with Failure
     case ProtectedServiceFailure(status: Int) extends SignUpResult with Failure
     case UnknownFailure(status: Int)          extends SignUpResult with Failure
+  }
+
+  extension (messages: Messages) {
+    def toSignUpLanguage: SignUpLanguage = {
+      if messages.lang.code == "cy" then SignUpLanguage.Welsh else SignUpLanguage.English
+    }
   }
 }
