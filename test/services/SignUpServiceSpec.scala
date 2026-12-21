@@ -30,6 +30,9 @@ import org.scalatest.BeforeAndAfterEach
 import org.scalatestplus.mockito.MockitoSugar
 import org.scalatestplus.play.guice.GuiceOneAppPerSuite
 import pages.*
+import play.api.i18n.Lang
+import play.api.i18n.Messages
+import play.api.i18n.MessagesApi
 import play.api.inject.*
 import play.api.inject.guice.GuiceApplicationBuilder
 import play.api.{Application, inject}
@@ -40,9 +43,6 @@ import uk.gov.hmrc.http.{HeaderCarrier, HttpResponse}
 import scala.concurrent.Future
 
 import SignUpServiceSpec.*
-import play.api.i18n.MessagesApi
-import play.api.i18n.Messages
-import play.api.i18n.Lang
 
 class SignUpServiceSpec
     extends SpecBase

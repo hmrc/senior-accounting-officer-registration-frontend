@@ -21,6 +21,7 @@ import models.UserAnswers
 import models.registration.*
 import pages.*
 import play.api.i18n.Lang.logger
+import play.api.i18n.Messages
 import play.api.libs.json.Json
 import repositories.SessionRepository
 import services.SignUpService.*
@@ -33,9 +34,6 @@ import scala.util.control.NonFatal
 
 import java.util.UUID
 import javax.inject.Inject
-import play.api.i18n.Messages
-
-import SignUpService.*
 
 class SignUpService @Inject() (
     signupConnector: SignUpConnector,
@@ -57,7 +55,9 @@ class SignUpService @Inject() (
   def getRegistrationState(idempotencyKey: String, userId: String)(using HeaderCarrier): Future[SignUpResult] =
     callGetRegistrationState(idempotencyKey, userId)
 
-  private def mapRequest(userAnswers: UserAnswers, idempotencyKey: Option[String])(using messages: Messages): Option[SignUpRequest] =
+  private def mapRequest(userAnswers: UserAnswers, idempotencyKey: Option[String])(using
+      messages: Messages
+  ): Option[SignUpRequest] =
     for {
       companyDetails <- userAnswers.get(CompanyDetailsPage)
       contacts       <- getContacts(userAnswers)
@@ -173,6 +173,3 @@ object SignUpService {
     }
   }
 }
-
-
-

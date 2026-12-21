@@ -33,9 +33,9 @@ class SignUpConnectorISpec extends ISpecBase {
   lazy val SUT: SignUpConnector = app.injector.instanceOf[SignUpConnector]
   given HeaderCarrier           = HeaderCarrier()
 
-  def submitUrl = "/senior-accounting-officer-registration/sign-up"
+  def submitUrl               = "/senior-accounting-officer-registration/sign-up"
   def submitFaultToleranceUrl = "/senior-accounting-officer-registration/v2/sign-up"
-  def getStateOfWorkUrl = "/senior-accounting-officer-registration/v2/sign-up/key"
+  def getStateOfWorkUrl       = "/senior-accounting-officer-registration/v2/sign-up/key"
 
   "A POST call from SignUpConnector.submit to the target URL" - {
     for status <- Seq(200, 400, 401, 500, 502) yield {
@@ -68,7 +68,8 @@ class SignUpConnectorISpec extends ISpecBase {
                     language = "String"
                   )
                 ),
-                idempotencyKey = None
+                idempotencyKey = None,
+                language = SignUpLanguage.English
               )
             )
             .futureValue
@@ -80,20 +81,21 @@ class SignUpConnectorISpec extends ISpecBase {
           1,
           postRequestedFor(urlEqualTo(URI(submitUrl).getPath))
             .withRequestBody(equalToJson("""
-              |{
-              |  "etmpSafeId" : "etmpSafeId",
-              |  "nominatedCompany" : {
-              |    "name" : "String",
-              |    "utr" : "String",
-              |    "crn" : "String"
-              |  },
-              |  "contacts" : [ {
-              |    "name" : "String",
-              |    "email" : "String",
-              |    "status" : "String",
-              |    "language" : "String"
-              |  } ]
-              |}""".stripMargin))
+                                           |{
+                                           |  "etmpSafeId" : "etmpSafeId",
+                                           |  "nominatedCompany" : {
+                                           |    "name" : "String",
+                                           |    "utr" : "String",
+                                           |    "crn" : "String"
+                                           |  },
+                                           |  "contacts" : [ {
+                                           |    "name" : "String",
+                                           |    "email" : "String",
+                                           |    "status" : "String",
+                                           |    "language" : "String"
+                                           |  } ],
+                                           |  "language": "English"
+                                           |}""".stripMargin))
         )
       }
     }
@@ -130,7 +132,8 @@ class SignUpConnectorISpec extends ISpecBase {
                     language = "String"
                   )
                 ),
-                idempotencyKey = Some("key")
+                idempotencyKey = Some("key"),
+                language = SignUpLanguage.English
               )
             )
             .futureValue
@@ -155,7 +158,8 @@ class SignUpConnectorISpec extends ISpecBase {
                                            |    "status" : "String",
                                            |    "language" : "String"
                                            |  } ],
-                                           |  "idempotencyKey": "key"
+                                           |  "idempotencyKey": "key",
+                                           |  "language": "English"
                                            |}""".stripMargin))
         )
       }

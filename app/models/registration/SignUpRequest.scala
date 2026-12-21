@@ -16,8 +16,8 @@
 
 package models.registration
 
-import play.api.libs.json.{Json, Writes}
 import play.api.libs.json.JsString
+import play.api.libs.json.{Json, Writes}
 
 final case class NominatedCompany(name: String, utr: String, crn: String)
 
