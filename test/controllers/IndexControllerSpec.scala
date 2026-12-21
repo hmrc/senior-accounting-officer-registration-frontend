@@ -96,7 +96,7 @@ class IndexControllerSpec extends SpecBase with MockitoSugar with BeforeAndAfter
         "fault tolerance disabled" - {
           "when Mongo is successfully cleared" in {
             disable(FaultTolerance)
-            when(mockSignUpService.submit(any())(using any()))
+            when(mockSignUpService.submit(any())(using any(), any()))
               .thenReturn(Future.successful(SignUpResult.Success("subscriptionId")))
             val testAnswers = emptyUserAnswers
             when(mockSessionRepository.clear(any())).thenReturn(Future.successful(true))
@@ -110,13 +110,13 @@ class IndexControllerSpec extends SpecBase with MockitoSugar with BeforeAndAfter
               status(result) mustEqual SEE_OTHER
               redirectLocation(result).value mustEqual routes.RegistrationCompleteController.onPageLoad.url
 
-              verify(mockSignUpService, times(1)).submit(meq(testAnswers))(using any())
+              verify(mockSignUpService, times(1)).submit(meq(testAnswers))(using any(), any())
               verify(mockSessionRepository, times(1)).clear(meq(userAnswersId))
             }
           }
 
           "when clearing Mongo return an error" in {
-            when(mockSignUpService.submit(any())(using any()))
+            when(mockSignUpService.submit(any())(using any(), any()))
               .thenReturn(Future.successful(SignUpResult.Success("subscriptionId")))
             val testAnswers = emptyUserAnswers
             when(mockSessionRepository.clear(any())).thenReturn(Future.failed(new RuntimeException("test exception")))
@@ -130,7 +130,7 @@ class IndexControllerSpec extends SpecBase with MockitoSugar with BeforeAndAfter
               status(result) mustEqual SEE_OTHER
               redirectLocation(result).value mustEqual routes.RegistrationCompleteController.onPageLoad.url
 
-              verify(mockSignUpService, times(1)).submit(meq(testAnswers))(using any())
+              verify(mockSignUpService, times(1)).submit(meq(testAnswers))(using any(), any())
               verify(mockSessionRepository, times(1)).clear(meq(userAnswersId))
             }
           }
@@ -140,7 +140,7 @@ class IndexControllerSpec extends SpecBase with MockitoSugar with BeforeAndAfter
       "must not wipe Mongo and continue to Registration Pending page" - {
         "when Mongo is not cleared - fault tolerance enabled" in {
           enable(FaultTolerance)
-          when(mockSignUpService.submitWithFaultTolerance(any())(using any()))
+          when(mockSignUpService.submitWithFaultTolerance(any())(using any(), any()))
             .thenReturn(Future.successful(SignUpResult.Pending("idempotencyKey")))
           val testAnswers = emptyUserAnswers
           when(mockSessionRepository.clear(any())).thenReturn(Future.successful(true))
@@ -156,7 +156,7 @@ class IndexControllerSpec extends SpecBase with MockitoSugar with BeforeAndAfter
               .onPageLoad("idempotencyKey")
               .url
 
-            verify(mockSignUpService, times(1)).submitWithFaultTolerance(meq(testAnswers))(using any())
+            verify(mockSignUpService, times(1)).submitWithFaultTolerance(meq(testAnswers))(using any(), any())
             verify(mockSessionRepository, never()).clear(meq(userAnswersId))
           }
         }
@@ -175,7 +175,7 @@ class IndexControllerSpec extends SpecBase with MockitoSugar with BeforeAndAfter
         "must throw an InternalServerException - fault tolerance disabled" in {
           disable(FaultTolerance)
 
-          when(mockSignUpService.submit(any())(using any()))
+          when(mockSignUpService.submit(any())(using any(), any()))
             .thenReturn(Future.successful(value))
           val testAnswers = emptyUserAnswers
 
@@ -189,14 +189,14 @@ class IndexControllerSpec extends SpecBase with MockitoSugar with BeforeAndAfter
               await(result)
             }
 
-            verify(mockSignUpService, times(1)).submit(meq(testAnswers))(using any())
+            verify(mockSignUpService, times(1)).submit(meq(testAnswers))(using any(), any())
             verify(mockSessionRepository, times(0)).clear(any())
           }
         }
         "must throw an InternalServerException - fault tolerance enabled" in {
           enable(FaultTolerance)
 
-          when(mockSignUpService.submitWithFaultTolerance(any())(using any()))
+          when(mockSignUpService.submitWithFaultTolerance(any())(using any(), any()))
             .thenReturn(Future.successful(value))
           val testAnswers = emptyUserAnswers
 
@@ -210,14 +210,14 @@ class IndexControllerSpec extends SpecBase with MockitoSugar with BeforeAndAfter
               await(result)
             }
 
-            verify(mockSignUpService, times(1)).submitWithFaultTolerance(meq(testAnswers))(using any())
+            verify(mockSignUpService, times(1)).submitWithFaultTolerance(meq(testAnswers))(using any(), any())
             verify(mockSessionRepository, times(0)).clear(any())
           }
         }
         "when SignUpService returns AlreadyRegistered - fault tolerance enabled" in {
           enable(FaultTolerance)
 
-          when(mockSignUpService.submitWithFaultTolerance(any())(using any()))
+          when(mockSignUpService.submitWithFaultTolerance(any())(using any(), any()))
             .thenReturn(Future.successful(SignUpResult.AlreadyRegistered))
 
           val testAnswers = emptyUserAnswers
@@ -232,14 +232,14 @@ class IndexControllerSpec extends SpecBase with MockitoSugar with BeforeAndAfter
               routes.AlreadyRegisteredController.onPageLoad().url
 
             verify(mockSignUpService, times(1))
-              .submitWithFaultTolerance(meq(testAnswers))(using any())
+              .submitWithFaultTolerance(meq(testAnswers))(using any(), any())
             verify(mockSessionRepository, never()).clear(meq(userAnswersId))
           }
         }
         "when SignUpService returns AlreadyRegistered- fault tolerance disabled" in {
           disable(FaultTolerance)
 
-          when(mockSignUpService.submit(any())(using any()))
+          when(mockSignUpService.submit(any())(using any(), any()))
             .thenReturn(Future.successful(SignUpResult.AlreadyRegistered))
 
           val testAnswers = emptyUserAnswers
@@ -256,7 +256,7 @@ class IndexControllerSpec extends SpecBase with MockitoSugar with BeforeAndAfter
               routes.AlreadyRegisteredController.onPageLoad().url
 
             verify(mockSignUpService, times(1))
-              .submit(meq(testAnswers))(using any())
+              .submit(meq(testAnswers))(using any(), any())
             verify(mockSessionRepository, times(1)).clear(meq(userAnswersId))
           }
         }

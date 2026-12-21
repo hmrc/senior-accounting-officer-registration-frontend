@@ -40,6 +40,9 @@ import uk.gov.hmrc.http.{HeaderCarrier, HttpResponse}
 import scala.concurrent.Future
 
 import SignUpServiceSpec.*
+import play.api.i18n.MessagesApi
+import play.api.i18n.Messages
+import play.api.i18n.Lang
 
 class SignUpServiceSpec
     extends SpecBase
@@ -57,6 +60,8 @@ class SignUpServiceSpec
   override def beforeEach(): Unit = {
     reset(mockSignUpConnector)
   }
+
+  given Messages = app.injector.instanceOf[MessagesApi].preferred(Seq.empty)
 
   Seq(Yes, No).foreach { answer =>
     s"submission with answer=$answer must select the correct contacts" in {
@@ -78,7 +83,8 @@ class SignUpServiceSpec
             etmpSafeId = "registeredBusinessPartnerId",
             nominatedCompany = NominatedCompany(name = "companyName", crn = "companyNumber", utr = "ctUtr"),
             contacts = contacts,
-            idempotencyKey = None
+            idempotencyKey = None,
+            language = SignUpLanguage.English
           )
         )
       )(using any())
@@ -133,7 +139,8 @@ class SignUpServiceSpec
                   crn = "companyNumber"
                 ),
                 contacts = List(Contact("name", "email", "valid", "en-GB")),
-                idempotencyKey = None
+                idempotencyKey = None,
+                language = SignUpLanguage.English
               )
             )
           )(using any())
@@ -165,7 +172,8 @@ class SignUpServiceSpec
                 ),
                 contacts =
                   List(Contact("name1", "email1", "valid", "en-GB"), Contact("name2", "email2", "valid", "en-GB")),
-                idempotencyKey = None
+                idempotencyKey = None,
+                language = SignUpLanguage.English
               )
             )
           )(using any())
@@ -361,6 +369,43 @@ class SignUpServiceSpec
               req.idempotencyKey.nonEmpty
             }
           )(using any())
+        }
+
+        "and the sign up is welsh" in {
+          val testIdempotencyKey = "key"
+          when(mockSignUpConnector.submitWithFaultTolerance(any())(using any())).thenReturn(
+            Future.successful(
+              HttpResponse(
+                202,
+                s"""{"idempotencyKey": "$testIdempotencyKey"}"""
+              )
+            )
+          )
+          val userAnswers = emptyUserAnswers
+            .updateGrs(testCompanyDetails)
+            .updateContact(First, "name", "email")
+            .updateContactHaveYouAddedAll(No)
+
+          given Messages = app.injector.instanceOf[MessagesApi].preferred(Seq(Lang("cy")))
+
+          val result = SUT.submitWithFaultTolerance(userAnswers)
+
+          result.futureValue mustBe Pending(testIdempotencyKey)
+
+          verify(mockSignUpConnector, times(1)).submitWithFaultTolerance(
+            argThat[SignUpRequest] { req =>
+              req.etmpSafeId == "registeredBusinessPartnerId" &&
+              req.nominatedCompany == NominatedCompany(
+                name = "companyName",
+                utr = "ctUtr",
+                crn = "companyNumber"
+              ) &&
+              req.contacts == List(Contact("name", "email", "valid", "en-GB")) &&
+              req.idempotencyKey.nonEmpty &&
+              req.language == SignUpLanguage.Welsh
+            }
+          )(using any())
+
         }
       }
 
