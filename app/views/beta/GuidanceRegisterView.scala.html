@@ -31,70 +31,63 @@
     <h2 class="govuk-heading-m">@messages("guidanceRegister.heading1")</h2>
     <ul class="govuk-list">
      <li>
-      <a class="govuk-link" href="#who-can-use-this-service">Who can use this service</a>
+      <a class="govuk-link" href="#who-can-use-this-service">@messages("guidanceRegister.whoCanUseService.linkText")</a>
      </li>
      <li>
-      <a class="govuk-link" href="#who-should-register">Who should register</a>
+      <a class="govuk-link" href="#who-should-register">@messages("guidanceRegister.whoShouldRegister.linkText")</a>
      </li>
      <li>
-      <a class="govuk-link" href="#what-you-will-need-to-register">What you will need to register</a>
+      <a class="govuk-link" href="#what-you-will-need-to-register">@messages("guidanceRegister.whatYouWillNeedToRegister.linkText")</a>
      </li>
      <li>
-      <a class="govuk-link" href="#what-happens-next">What happens next</a>
+      <a class="govuk-link" href="#what-happens-next">@messages("guidanceRegister.whatHappensNext.linkText")</a>
      </li>
     </ul>
 
      <!-- WHO MUST USE THIS SERVICE -->
-    <h2 class="govuk-heading-m" id="who-can-use-this-service">
-     Who can use this service
-    </h2>
-    <p class="govuk-body">You can use this service if your company was incorporated in the UK and, in its previous financial year, had a turnover of more than £200 million or a balance sheet total of more than £2 billion.</p>
-    <p class="govuk-body">This also applies if its turnover or balance sheet total, when combined with other UK companies in the same group, meets either amount. These are known as qualifying companies under the SAO regime.</p>
-    <p class="govuk-body">Read more about aggregation of turnover in the HMRC <a class="govuk-link" href="https://www.gov.uk/hmrc-internal-manuals/senior-accounting-officers-guidance" target="_blank" rel="noreferrer noopener">Senior Accounting Officer internal manual (opens in new tab)</a></p>
+    <h2 class="govuk-heading-m" id="who-can-use-this-service">@messages("guidanceRegister.whoCanUseService.linkText")</h2>
+    <p class="govuk-body">@messages("guidanceRegister.whoCanUseService.paragraph1")</p>
+    <p class="govuk-body">@messages("guidanceRegister.whoCanUseService.paragraph2")</p>
+    <p class="govuk-body">@messages("guidanceRegister.whoCanUseService.paragraph3")</p>
 
      <!-- WHO SHOULD REGISTER-->
     <h2 class="govuk-heading-m" id="who-should-register">
-     Who should register
+      @messages("guidanceRegister.whoShouldRegister.heading1")
     </h2>
-    <p class="govuk-body">Anyone from your organisation can register to use this service, including the SAO.</p>
+  <p class="govuk-body">@messages("guidanceRegister.whoShouldRegister.paragraph1")</p>
 
-    <h3 class="govuk-heading-s">Choosing a company to register</h3>
-    <p class="govuk-body">You may nominate one UK company in your organisation to create an account. The nominated company will use the account to submit notifications and certificates for the qualifying companies.</p>
+    <h3 class="govuk-heading-s">@messages("guidanceRegister.whoShouldRegister.heading2")</h3>
+    <p class="govuk-body">@messages("guidanceRegister.whoShouldRegister.paragraph2")</p>
 
-    <h3 class="govuk-heading-s">Organisations with more than one SAO</h3>
-    <p class="govuk-body">If your organisation has more than one SAO, you can either register once for all SAOs or separately for each SAO.</p>
+    <h3 class="govuk-heading-s">@messages("guidanceRegister.whoShouldRegister.heading3")</h3>
+    <p class="govuk-body">@messages("guidanceRegister.whoShouldRegister.paragraph3")</p>
 
 
     <div class="govuk-inset-text">
-     Example: If your organisation has 3 SAOs, you can register once and manage all 3 submissions within a single SAO account, or register separately for each one.
+      @messages("guidanceRegister.whoShouldRegister.insetText")
     </div>
 
      <!-- WHAT YOU WILL NEED TO REGISTER -->
     <h2 class="govuk-heading-m" id="what-you-will-need-to-register">
-     What you will need to register
+      @messages("guidanceRegister.whatYouWillNeedToRegister.heading1")
     </h2>
-    <p class="govuk-body">To register, you need to provide the:</p>
+    <p class="govuk-body">@messages("guidanceRegister.whatYouWillNeedToRegister.paragraph1")</p>
     <ul class="govuk-list govuk-list--bullet">
-     <li>nominated company name</li>
-     <li>Company Registration Number (CRN)</li>
-     <li>Unique Taxpayer Reference (UTR)</li>
-     <li>contact details of the person authorised to make the submission</li>
-     <li>
-      organisation Government Gateway ID (not an individual or agent account).
-     </li>
+     <li>@messages("guidanceRegister.whatYouWillNeedToRegister.bulletPoint1")</li>
+     <li>@messages("guidanceRegister.whatYouWillNeedToRegister.bulletPoint2")</li>
+     <li>@messages("guidanceRegister.whatYouWillNeedToRegister.bulletPoint3")</li>
+     <li>@messages("guidanceRegister.whatYouWillNeedToRegister.bulletPoint4")</li>
+     <li>@messages("guidanceRegister.whatYouWillNeedToRegister.bulletPoint5")</li>
     </ul>
-    <p class="govuk-body">You can register and access the SAO service through your HMRC Business Tax Account (BTA).</p>
-    <p class="govuk-body">You can use any Government Gateway ID in your organisation, for example, the one you use for Corporation tax. If you do not have an organisation
-        <a class="govuk-link" href="https://www.gov.uk/log-in-register-hmrc-online-services">Government Gateway ID</a> or HMRC
-        <a class="govuk-link" href="https://www.gov.uk/guidance/sign-in-to-your-hmrc-business-tax-account" target="_blank">Business Tax Account (opens in new tab)</a>, you'll need to set one up first.
-    </p>
+    <p class="govuk-body">@messages("guidanceRegister.whatYouWillNeedToRegister.paragraph2")</p>
+    <p class="govuk-body">@messages("guidanceRegister.whatYouWillNeedToRegister.paragraph3")</p>
 
      <!-- START NOW-->
 
 
 
     <a href="@routes.IndexController.onPageLoad().url" role="button" draggable="false" class="govuk-button govuk-button--start" data-module="govuk-button" data-govuk-button-init="">
-     Start now
+      @messages("guidanceRegister.startNow.linkText")
      <svg class="govuk-button__start-icon" xmlns="http://www.w3.org/2000/svg" width="17.5" height="19" viewBox="0 0 33 40" aria-hidden="true" focusable="false">
       <path fill="currentColor" d="M0 0h13l20 20-20 20H0l20-20z"></path>
      </svg>

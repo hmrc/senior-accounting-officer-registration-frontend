@@ -198,6 +198,43 @@ guidanceSubmit.heading = Submit your Senior Accounting Officer notification and 
 
 guidanceRegister.paragraph1 = Find out how to register to submit your Senior Accounting Officer (SAO) notification and certificate online.
 guidanceRegister.heading1 = Contents
+guidanceRegister.whoCanUseService.linkText = Who can use this service
+guidanceRegister.whoShouldRegister.linkText = Who should register
+guidanceRegister.whatYouWillNeedToRegister.linkText = What you will need to register
+guidanceRegister.whatHappensNext.linkText = What happens next
+guidanceRegister.whoCanUseService.heading = Who can use this service
+guidanceRegister.whoCanUseService.paragraph1 = You can use this service if your company was incorporated in the UK and, in its previous financial year, had a turnover of more than £200 million or a balance sheet total of more than £2 billion.
+guidanceRegister.whoCanUseService.paragraph2 = This also applies if its turnover or balance sheet total, when combined with other UK companies in the same group, meets either amount. These are known as qualifying companies under the SAO regime.
+guidanceRegister.whoCanUseService.paragraph3 = Read more about aggregation of turnover in the HMRC <a class="govuk-link" href="https://www.gov.uk/hmrc-internal-manuals/senior-accounting-officers-guidance" target="_blank" rel="noreferrer noopener">Senior Accounting Officer internal manual (opens in new tab)</a>
+guidanceRegister.whoShouldRegister.heading1 = Who should register
+guidanceRegister.whoShouldRegister.paragraph1 = Anyone from your organisation can register to use this service, including the SAO.
+guidanceRegister.whoShouldRegister.heading2 = Choosing a company to register
+guidanceRegister.whoShouldRegister.paragraph2 = You may nominate one UK company in your organisation to create an account. The nominated company will use the account to submit notifications and certificates for the qualifying companies.
+guidanceRegister.whoShouldRegister.heading3 = Organisations with more than one SAO
+guidanceRegister.whoShouldRegister.paragraph3 = If your organisation has more than one SAO, you can either register once for all SAOs or separately for each SAO.
+guidanceRegister.whoShouldRegister.insetText = Example: If your organisation has 3 SAOs, you can register once and manage all 3 submissions within a single SAO account, or register separately for each one.
+
+guidanceRegister.whatYouWillNeedToRegister.heading1 = What you will need to register
+guidanceRegister.whatYouWillNeedToRegister.paragraph1 = To register, you need to provide the:
+guidanceRegister.whatYouWillNeedToRegister.bulletPoint1 = nominated company name
+guidanceRegister.whatYouWillNeedToRegister.bulletPoint2 = Company Registration Number (CRN)
+guidanceRegister.whatYouWillNeedToRegister.bulletPoint3 = Unique Taxpayer Reference (UTR)
+guidanceRegister.whatYouWillNeedToRegister.bulletPoint4 = contact details of the person authorised to make the submission
+guidanceRegister.whatYouWillNeedToRegister.bulletPoint5 = organisation Government Gateway ID (not an individual or agent account).
+guidanceRegister.whatYouWillNeedToRegister.paragraph2 = You can register and access the SAO service through your HMRC Business Tax Account (BTA).
+guidanceRegister.whatYouWillNeedToRegister.paragraph3 = You can use any Government Gateway ID in your organisation, for example, the one you use for Corporation tax. If you do not have an organisation <a class="govuk-link" href="https://www.gov.uk/log-in-register-hmrc-online-services">Government Gateway ID</a> or HMRC <a class="govuk-link" href="https://www.gov.uk/guidance/sign-in-to-your-hmrc-business-tax-account" target="_blank">Business Tax Account (opens in new tab)</a>, you'll need to set one up first.
+
+guidanceRegister.startNow.linkText = Start now
+guidanceRegister.whatHappensNext.heading = What happens next
+guidanceRegister.whatHappensNext.paragraph1 = You can find a link to the digital SAO service on your HMRC business tax account. From there you can manage your account and make a submission.
+guidanceRegister.whatHappensNext.paragraph2WithLink = After you've registered, read about how to<a class="govuk-link" href={0} target="_blank" > submit a Senior Accounting Officer notification and certificate (opens in new tab)
+
+guidanceRegister.sideColumn.heading1 = Related content
+guidanceRegister.sideColumn.linkText1 = Submit your Senior Accounting Officer notification and certificate (opens in new tab)
+guidanceRegister.sideColumn.heading2 = Collection
+guidanceRegister.sideColumn.linkText2 = Senior Accounting Officer: detailed information
+
+
 
 betaBanner.tag = Beta
 betaBanner.paragraph = This is a new service. We’re still working on ways to improve it.
