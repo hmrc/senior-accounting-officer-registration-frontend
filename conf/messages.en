@@ -195,6 +195,10 @@ guidanceCollection.heading = Senior Accounting Officer: detailed information
 guidanceSubmit.title = Submit your Senior Accounting Officer notification and certificate
 guidanceSubmit.heading = Submit your Senior Accounting Officer notification and certificate
 
+
+guidanceRegister.paragraph1 = Find out how to register to submit your Senior Accounting Officer (SAO) notification and certificate online.
+guidanceRegister.heading1 = Contents
+
 betaBanner.tag = Beta
 betaBanner.paragraph = This is a new service. We’re still working on ways to improve it.
 
