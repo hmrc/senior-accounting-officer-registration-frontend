@@ -215,7 +215,7 @@ guidanceRegister.whoShouldRegister.subheading2 = Choosing a company to register
 guidanceRegister.whoShouldRegister.paragraph2 = You may nominate one UK company in your organisation to create an account. The nominated company will use the account to submit notifications and certificates for the qualifying companies.
 guidanceRegister.whoShouldRegister.subheading3 = Organisations with more than one SAO
 guidanceRegister.whoShouldRegister.paragraph3 = If your organisation has more than one SAO, you can either register once for all SAOs or separately for each SAO.
-guidanceRegister.whoShouldRegister.insetText = Example: If your organisation has 3 SAOs, you can register once and manage all 3 submissions within a single SAO account, or register separately for each one.
+guidanceRegister.whoShouldRegister.inset = Example: If your organisation has 3 SAOs, you can register once and manage all 3 submissions within a single SAO account, or register separately for each one.
 
 guidanceRegister.whatYouWillNeedToRegister.subheading = What you will need to register
 guidanceRegister.whatYouWillNeedToRegister.paragraph1 = To register, you need to provide the:
@@ -281,7 +281,7 @@ guidanceCollection.paragraph1 = Guidance on the Senior Accounting Officer (SAO) 
 guidanceCollection.subheading = Contents
 
 guidanceCollection.saoRegime.linkText = SAO regime
-guidanceCollection.guidance.linkText = Guidance
+guidanceCollection.guidance.linkText1 = Guidance
 guidanceCollection.hmrcManual.linkText1 = HMRC manual
 guidanceCollection.webinars.linkText1 = Webinars
 
@@ -291,8 +291,8 @@ guidanceCollection.saoRegime.paragraph2 = Each year, companies must tell HMRC wh
 
 guidanceCollection.guidance.subheading = Guidance
 guidanceCollection.guidance.paragraph = These guidance pages will help customers who fall under the SAO regime to register and submit a notification and certificate using the digital service.
-guidanceCollection.guidance.linkText1 = Register to submit your Senior Accounting Officer notification and certificate
-guidanceCollection.guidance.linkText2 = Submit your Senior Accounting Officer notification and certificate
+guidanceCollection.guidance.linkText2 = Register to submit your Senior Accounting Officer notification and certificate
+guidanceCollection.guidance.linkText3 = Submit your Senior Accounting Officer notification and certificate
 
 guidanceCollection.hmrcManual.subheading = HMRC manual
 guidanceCollection.hmrcManual.paragraph = Legal and technical guidance for HMRC staff and tax professionals on the Senior Accounting Officer regime.

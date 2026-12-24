@@ -215,7 +215,7 @@ guidanceRegister.whoShouldRegister.subheading2 = Dewis cwmni i’w gofrestru
 guidanceRegister.whoShouldRegister.paragraph2 = Gallwch enwebu un cwmni yn y DU yn eich sefydliad i greu cyfrif. Bydd y cwmni enwebedig hwn yn defnyddio’r cyfrif i gyflwyno hysbysiadau a thystysgrifau ar gyfer y cwmnïau cymhwysol.
 guidanceRegister.whoShouldRegister.subheading3 = Sefydliadau gyda mwy nag un SAO
 guidanceRegister.whoShouldRegister.paragraph3 = Os oes gan eich sefydliad fwy nag un SAO, gallwch naill ai gofrestru unwaith ar gyfer pob SAO, neu gofrestru ar wahân ar gyfer pob un.
-guidanceRegister.whoShouldRegister.insetText = Enghraifft: Os oes gan eich sefydliad 3 SAO, gallwch gofrestru unwaith a rheoli popeth sy’n cael ei gyflwyno o fewn un cyfrif SAO, neu gallwch gofrestru ar wahân ar gyfer pob un.
+guidanceRegister.whoShouldRegister.inset = Enghraifft: Os oes gan eich sefydliad 3 SAO, gallwch gofrestru unwaith a rheoli popeth sy’n cael ei gyflwyno o fewn un cyfrif SAO, neu gallwch gofrestru ar wahân ar gyfer pob un.
 
 guidanceRegister.whatYouWillNeedToRegister.subheading = Yr hyn y bydd ei angen arnoch i gofrestru
 guidanceRegister.whatYouWillNeedToRegister.paragraph1 = I gofrestru, bydd angen i chi roi’r wybodaeth ganlynol:
@@ -281,7 +281,7 @@ guidanceCollection.paragraph1 = Arweiniad ar gyfundrefn yr Uwch-swyddog Cyfrifyd
 guidanceCollection.subheading = Cynnwys
 
 guidanceCollection.saoRegime.linkText = Cyfundrefn yr SAO
-guidanceCollection.guidance.linkText = Arweiniad
+guidanceCollection.guidance.linkText1 = Arweiniad
 guidanceCollection.hmrcManual.linkText1 = Llawlyfr CThEF
 guidanceCollection.webinars.linkText1 = Gweminarau
 
@@ -291,8 +291,8 @@ guidanceCollection.saoRegime.paragraph2 = Bob blwyddyn, mae’n rhaid i gwmnïau
 
 guidanceCollection.guidance.subheading = Arweiniad
 guidanceCollection.guidance.paragraph = Bydd yr arweiniad hwn yn helpu’r cwsmeriaid sydd o dan gyfundrefn yr SAO i ddefnyddio’r gwasanaeth digidol i gofrestru a chyflwyno hysbysiadau a thystysgrifau.
-guidanceCollection.guidance.linkText1 = Cofrestru i gyflwyno’ch hysbysiad a thystysgrif ar gyfer Uwch-swyddog Cyfrifyddu
-guidanceCollection.guidance.linkText2 = Cyflwyno’ch hysbysiad a thystysgrif ar gyfer Uwch-swyddog Cyfrifyddu
+guidanceCollection.guidance.linkText2 = Cofrestru i gyflwyno’ch hysbysiad a thystysgrif ar gyfer Uwch-swyddog Cyfrifyddu
+guidanceCollection.guidance.linkText3 = Cyflwyno’ch hysbysiad a thystysgrif ar gyfer Uwch-swyddog Cyfrifyddu
 
 guidanceCollection.hmrcManual.subheading = Llawlyfr CThEF
 guidanceCollection.hmrcManual.paragraph = Arweiniad technegol a gyfreithiol ynghylch cyfundrefn yr Uwch-swyddog Cyfrifyddu, ar gyfer staff CThEF a gweithwyr proffesiynol yn y maes treth.
