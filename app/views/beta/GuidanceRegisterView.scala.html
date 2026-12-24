@@ -21,14 +21,16 @@
 
 @()(using request: Request[?], messages: Messages)
 
+
+
 @layout(pageTitle = titleNoForm(messages("guidance.title")), showBackLink = false) {
    <div class="govuk-grid-column-two-thirds">
-    <span class="govuk-caption-l">Guidance</span>
+    <span class="govuk-caption-l">@messages("guidanceRegister.caption")</span>
     <h1 class="govuk-heading-l">@messages("guidance.heading")</h1>
     <p class="govuk-body">@messages("guidanceRegister.paragraph1")</p>
     <hr class="govuk-section-break govuk-section-break--xl govuk-section-break--visible">
      <!-- MAIN COLUMN -->
-    <h2 class="govuk-heading-m">@messages("guidanceRegister.heading1")</h2>
+    <h2 class="govuk-heading-m">@messages("guidanceRegister.subheading")</h2>
     <ul class="govuk-list">
      <li>
       <a class="govuk-link" href="#who-can-use-this-service">@messages("guidanceRegister.whoCanUseService.linkText")</a>
@@ -45,21 +47,21 @@
     </ul>
 
      <!-- WHO MUST USE THIS SERVICE -->
-    <h2 class="govuk-heading-m" id="who-can-use-this-service">@messages("guidanceRegister.whoCanUseService.linkText")</h2>
+    <h2 class="govuk-heading-m" id="who-can-use-this-service">@messages("guidanceRegister.whoCanUseService.subheading")</h2>
     <p class="govuk-body">@messages("guidanceRegister.whoCanUseService.paragraph1")</p>
     <p class="govuk-body">@messages("guidanceRegister.whoCanUseService.paragraph2")</p>
-    <p class="govuk-body">@messages("guidanceRegister.whoCanUseService.paragraph3")</p>
+    <p class="govuk-body">@Html(messages("guidanceRegister.whoCanUseService.paragraph3WithLink"))</p>
 
      <!-- WHO SHOULD REGISTER-->
     <h2 class="govuk-heading-m" id="who-should-register">
-      @messages("guidanceRegister.whoShouldRegister.heading1")
+      @messages("guidanceRegister.whoShouldRegister.subheading1")
     </h2>
   <p class="govuk-body">@messages("guidanceRegister.whoShouldRegister.paragraph1")</p>
 
-    <h3 class="govuk-heading-s">@messages("guidanceRegister.whoShouldRegister.heading2")</h3>
+    <h3 class="govuk-heading-s">@messages("guidanceRegister.whoShouldRegister.subheading2")</h3>
     <p class="govuk-body">@messages("guidanceRegister.whoShouldRegister.paragraph2")</p>
 
-    <h3 class="govuk-heading-s">@messages("guidanceRegister.whoShouldRegister.heading3")</h3>
+    <h3 class="govuk-heading-s">@messages("guidanceRegister.whoShouldRegister.subheading3")</h3>
     <p class="govuk-body">@messages("guidanceRegister.whoShouldRegister.paragraph3")</p>
 
 
@@ -69,7 +71,7 @@
 
      <!-- WHAT YOU WILL NEED TO REGISTER -->
     <h2 class="govuk-heading-m" id="what-you-will-need-to-register">
-      @messages("guidanceRegister.whatYouWillNeedToRegister.heading1")
+      @messages("guidanceRegister.whatYouWillNeedToRegister.subheading")
     </h2>
     <p class="govuk-body">@messages("guidanceRegister.whatYouWillNeedToRegister.paragraph1")</p>
     <ul class="govuk-list govuk-list--bullet">
@@ -80,7 +82,7 @@
      <li>@messages("guidanceRegister.whatYouWillNeedToRegister.bulletPoint5")</li>
     </ul>
     <p class="govuk-body">@messages("guidanceRegister.whatYouWillNeedToRegister.paragraph2")</p>
-    <p class="govuk-body">@messages("guidanceRegister.whatYouWillNeedToRegister.paragraph3")</p>
+    <p class="govuk-body">@Html(messages("guidanceRegister.whatYouWillNeedToRegister.paragraph3WithLink"))</p>
 
      <!-- START NOW-->
 
@@ -94,20 +96,20 @@
     </a>
 
      <!-- WHAT HAPPENS NEXT -->
-    <h2 class="govuk-heading-m" id="what-happens-next">What happens next</h2>
-    <p class="govuk-body">You can find a link to the digital SAO service on your HMRC business tax account. From there you can manage your account and make a submission.</p>
-    <p class="govuk-body">After you've registered, read about how to<a class="govuk-link" href="@controllers.beta.routes.GuidanceSubmitController.onPageLoad().url" target="_blank" > submit a Senior Accounting Officer notification and certificate (opens in new tab)</a>.
-    </p>
+    <h2 class="govuk-heading-m" id="what-happens-next">@messages("guidanceRegister.whatHappensNext.subheading")</h2>
+    <p class="govuk-body">@messages("guidanceRegister.whatHappensNext.paragraph1")</p>
+    <p class="govuk-body">@Html(messages("guidanceRegister.whatHappensNext.paragraph2WithLink", controllers.beta.routes.GuidanceSubmitController.onPageLoad()))</p>
+
    </div>
     <!-- SIDE COLUMN -->
    <div class="govuk-grid-column-one-third">
-    <h2 class="govuk-heading-m">Related content</h2>
+    <h2 class="govuk-heading-m">@messages("guidanceRegister.sideColumn.subheading1")</h2>
     <p class="govuk-body">
-     <a href="@controllers.beta.routes.GuidanceSubmitController.onPageLoad().url" target="_blank" rel="noreferrer noopener">Submit your Senior Accounting Officer notification and certificate (opens in new tab)</a>
+     <a href="@controllers.beta.routes.GuidanceSubmitController.onPageLoad().url" target="_blank" rel="noreferrer noopener">@messages("guidanceRegister.sideColumn.linkText1")</a>
     </p>
-    <h2 class="govuk-heading-s">Collection</h2>
+    <h2 class="govuk-heading-s">@messages("guidanceRegister.sideColumn.subheading2")</h2>
     <p class="govuk-body">
-     <a href="@controllers.beta.routes.GuidanceCollectionController.onPageLoad().url">Senior Accounting Officer: detailed information</a>
+     <a href="@controllers.beta.routes.GuidanceCollectionController.onPageLoad().url">@messages("guidanceRegister.sideColumn.linkText2")</a>
     </p>
    </div>
 

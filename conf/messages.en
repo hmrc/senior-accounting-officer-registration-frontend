@@ -195,26 +195,29 @@ guidanceCollection.heading = Senior Accounting Officer: detailed information
 guidanceSubmit.title = Submit your Senior Accounting Officer notification and certificate
 guidanceSubmit.heading = Submit your Senior Accounting Officer notification and certificate
 
-
+guidanceRegister.caption = Guidance
 guidanceRegister.paragraph1 = Find out how to register to submit your Senior Accounting Officer (SAO) notification and certificate online.
-guidanceRegister.heading1 = Contents
+guidanceRegister.subheading = Contents
+
 guidanceRegister.whoCanUseService.linkText = Who can use this service
 guidanceRegister.whoShouldRegister.linkText = Who should register
 guidanceRegister.whatYouWillNeedToRegister.linkText = What you will need to register
 guidanceRegister.whatHappensNext.linkText = What happens next
-guidanceRegister.whoCanUseService.heading = Who can use this service
+
+guidanceRegister.whoCanUseService.subheading = Who can use this service
 guidanceRegister.whoCanUseService.paragraph1 = You can use this service if your company was incorporated in the UK and, in its previous financial year, had a turnover of more than £200 million or a balance sheet total of more than £2 billion.
 guidanceRegister.whoCanUseService.paragraph2 = This also applies if its turnover or balance sheet total, when combined with other UK companies in the same group, meets either amount. These are known as qualifying companies under the SAO regime.
-guidanceRegister.whoCanUseService.paragraph3 = Read more about aggregation of turnover in the HMRC <a class="govuk-link" href="https://www.gov.uk/hmrc-internal-manuals/senior-accounting-officers-guidance" target="_blank" rel="noreferrer noopener">Senior Accounting Officer internal manual (opens in new tab)</a>
-guidanceRegister.whoShouldRegister.heading1 = Who should register
+guidanceRegister.whoCanUseService.paragraph3WithLink = Read more about aggregation of turnover in the HMRC <a href="https://www.gov.uk/hmrc-internal-manuals/senior-accounting-officers-guidance" target="_blank" rel="noreferrer noopener">Senior Accounting Officer internal manual (opens in new tab)</a>
+
+guidanceRegister.whoShouldRegister.subheading1 = Who should register
 guidanceRegister.whoShouldRegister.paragraph1 = Anyone from your organisation can register to use this service, including the SAO.
-guidanceRegister.whoShouldRegister.heading2 = Choosing a company to register
+guidanceRegister.whoShouldRegister.subheading2 = Choosing a company to register
 guidanceRegister.whoShouldRegister.paragraph2 = You may nominate one UK company in your organisation to create an account. The nominated company will use the account to submit notifications and certificates for the qualifying companies.
-guidanceRegister.whoShouldRegister.heading3 = Organisations with more than one SAO
+guidanceRegister.whoShouldRegister.subheading3 = Organisations with more than one SAO
 guidanceRegister.whoShouldRegister.paragraph3 = If your organisation has more than one SAO, you can either register once for all SAOs or separately for each SAO.
 guidanceRegister.whoShouldRegister.insetText = Example: If your organisation has 3 SAOs, you can register once and manage all 3 submissions within a single SAO account, or register separately for each one.
 
-guidanceRegister.whatYouWillNeedToRegister.heading1 = What you will need to register
+guidanceRegister.whatYouWillNeedToRegister.subheading = What you will need to register
 guidanceRegister.whatYouWillNeedToRegister.paragraph1 = To register, you need to provide the:
 guidanceRegister.whatYouWillNeedToRegister.bulletPoint1 = nominated company name
 guidanceRegister.whatYouWillNeedToRegister.bulletPoint2 = Company Registration Number (CRN)
@@ -222,18 +225,86 @@ guidanceRegister.whatYouWillNeedToRegister.bulletPoint3 = Unique Taxpayer Refere
 guidanceRegister.whatYouWillNeedToRegister.bulletPoint4 = contact details of the person authorised to make the submission
 guidanceRegister.whatYouWillNeedToRegister.bulletPoint5 = organisation Government Gateway ID (not an individual or agent account).
 guidanceRegister.whatYouWillNeedToRegister.paragraph2 = You can register and access the SAO service through your HMRC Business Tax Account (BTA).
-guidanceRegister.whatYouWillNeedToRegister.paragraph3 = You can use any Government Gateway ID in your organisation, for example, the one you use for Corporation tax. If you do not have an organisation <a class="govuk-link" href="https://www.gov.uk/log-in-register-hmrc-online-services">Government Gateway ID</a> or HMRC <a class="govuk-link" href="https://www.gov.uk/guidance/sign-in-to-your-hmrc-business-tax-account" target="_blank">Business Tax Account (opens in new tab)</a>, you'll need to set one up first.
+guidanceRegister.whatYouWillNeedToRegister.paragraph3WithLink = You can use any Government Gateway ID in your organisation, for example, the one you use for Corporation tax. If you do not have an organisation <a href="https://www.gov.uk/log-in-register-hmrc-online-services" class="govuk-link">Government Gateway ID</a> or HMRC <a href="https://www.gov.uk/guidance/sign-in-to-your-hmrc-business-tax-account" target="_blank" class="govuk-link">Business Tax Account (opens in new tab)</a>, you'll need to set one up first.
 
 guidanceRegister.startNow.linkText = Start now
-guidanceRegister.whatHappensNext.heading = What happens next
+guidanceRegister.whatHappensNext.subheading = What happens next
 guidanceRegister.whatHappensNext.paragraph1 = You can find a link to the digital SAO service on your HMRC business tax account. From there you can manage your account and make a submission.
-guidanceRegister.whatHappensNext.paragraph2WithLink = After you've registered, read about how to<a class="govuk-link" href={0} target="_blank" > submit a Senior Accounting Officer notification and certificate (opens in new tab)
+guidanceRegister.whatHappensNext.paragraph2WithLink = After you've registered, read about how to <a class="govuk-link" href={0} target="_blank"> submit a Senior Accounting Officer notification and certificate (opens in new tab)</a>.
 
-guidanceRegister.sideColumn.heading1 = Related content
+guidanceRegister.sideColumn.subheading1 = Related content
 guidanceRegister.sideColumn.linkText1 = Submit your Senior Accounting Officer notification and certificate (opens in new tab)
-guidanceRegister.sideColumn.heading2 = Collection
+guidanceRegister.sideColumn.subheading2 = Collection
 guidanceRegister.sideColumn.linkText2 = Senior Accounting Officer: detailed information
 
+guidanceSubmit.caption = Guidance
+guidanceSubmit.paragraph1 = Find out how to submit your Senior Accounting Officer (SAO) notification and certificate online.
+guidanceSubmit.subheading = Contents
+
+guidanceSubmit.howToSubmit.linkText = How to submit a notification and certificate
+guidanceSubmit.whenToSubmit.linkText = When to submit
+guidanceSubmit.whatHappensLate.linkText = What happens if you submit late
+guidanceSubmit.whatYouNeed.linkText = Get Support
+
+guidanceSubmit.paragraph1WithLink = Before you can make a submission, you will need to have <a class="govuk-link" href={0} target="_blank">completed your registration for the Senior Accounting Officer digital service (opens in a new tab)</a>.
+guidanceSubmit.paragraph2 = After you have registered, you can access the service by logging into your HMRC business tax account to make your submission.
+
+guidanceSubmit.howToSubmitANotAndCert.subheading = How to submit a notification and certificate
+guidanceSubmit.howToSubmitANotAndCert.paragraph1 = To make a submission you will need to:
+guidanceSubmit.howToSubmitANotAndCert.bulletPoint1 = sign into the SAO service to submit your notification and certificate
+guidanceSubmit.howToSubmitANotAndCert.bulletPoint2 = download and complete a submission template
+guidanceSubmit.howToSubmitANotAndCert.bulletPoint3 = list all companies the SAO was responsible for during the financial year
+guidanceSubmit.howToSubmitANotAndCert.bulletPoint4 = provide the SAO details and confirm whether each company has a qualified or unqualified certificate
+guidanceSubmit.howToSubmitANotAndCert.paragraph2 = You must be the SAO or be authorised by the SAO to make a submission.
+guidanceSubmit.howToSubmitANotAndCert.paragraph3 = If you choose to submit for more than one SAO, complete a separate submission for each SAO through the same account.
+
+guidanceSubmit.start.linkText = Sign in
+
+guidanceSubmit.whenToSubmit.subheading = When to submit
+guidanceSubmit.whenToSubmit.paragraph1 = After the financial year ends, you must submit a notification and a certificate, including for dormant or liquidated companies.
+guidanceSubmit.whenToSubmit.paragraph2 = The deadline is:
+guidanceSubmit.whenToSubmit.bulletPoint1 = 6 months after the end of the financial year for public limited companies
+guidanceSubmit.whenToSubmit.bulletPoint2 = 9 months after the end of the financial year for other companies
+
+guidanceSubmit.whatHappensLate.subheading1 = What happens if you submit late
+guidanceSubmit.whatHappensLate.paragraph1 = An SAO may be charged a £5,000 penalty if a certificate is late, missing, or contains careless or deliberate inaccuracies. A group may also be charged £5,000 if it does not notify HMRC of the SAO for the financial year before the deadline.
+guidanceSubmit.whatHappensLate.subheading2 = More information
+guidanceSubmit.whatHappensLate.paragraph2WithLink = For detailed information about penalties you can read the <a class="govuk-link" href="https://www.gov.uk/hmrc-internal-manuals/senior-accounting-officers-guidance/saog18500">Senior Accounting Officer internal manual</a>.
+
+guidanceSubmit.sideColumn.subheading1 = Related content
+guidanceSubmit.sideColumn.linkText1 = Submit your Senior Accounting Officer notification and certificate (opens in new tab)
+guidanceSubmit.sideColumn.subheading2 = Collection
+guidanceSubmit.sideColumn.linkText2 = Senior Accounting Officer: detailed information
+
+guidanceCollection.caption = Guidance
+guidanceCollection.paragraph1 = Guidance on the Senior Accounting Officer (SAO) regime, including how to register and submit SAO information to HMRC.
+guidanceCollection.subheading = Contents
+
+guidanceCollection.saoRegime.linkText = SAO regime
+guidanceCollection.guidance.linkText = Guidance
+guidanceCollection.hmrcManual.linkText1 = HMRC manual
+guidanceCollection.webinars.linkText1 = Webinars
+
+guidanceCollection.saoRegime.subheading = SAO regime
+guidanceCollection.saoRegime.paragraph1 = The SAO regime applies to large UK companies and groups. It requires qualifying companies, under the Finance Act 2009, to appoint an SAO who is responsible for ensuring the company has appropriate tax accounting arrangements.
+guidanceCollection.saoRegime.paragraph2 = Each year, companies must tell HMRC who their SAO was and submit a certificate confirming whether those arrangements were in place.
+
+guidanceCollection.guidance.subheading = Guidance
+guidanceCollection.guidance.paragraph = These guidance pages will help customers who fall under the SAO regime to register and submit a notification and certificate using the digital service.
+guidanceCollection.guidance.linkText1 = Register to submit your Senior Accounting Officer notification and certificate
+guidanceCollection.guidance.linkText2 = Submit your Senior Accounting Officer notification and certificate
+
+guidanceCollection.hmrcManual.subheading = HMRC manual
+guidanceCollection.hmrcManual.paragraph = Legal and technical guidance for HMRC staff and tax professionals on the Senior Accounting Officer regime.
+guidanceCollection.hmrcManual.linkText2 = Senior Accounting Officer Guidance - HMRC internal manual
+
+guidanceCollection.webinars.subheading = Webinars
+guidanceCollection.webinars.paragraph1 = Our webinars are aimed at businesses that must comply with the Senior Accounting Officer regime. They will also support external agents or firms that provide advice on SAO compliance for those businesses.
+guidanceCollection.webinars.paragraph2 = The first took place on 19 May 2026 and covered:
+guidanceCollection.webinars.bulletPoint1 = why SAO is going digital
+guidanceCollection.webinars.bulletPoint2 = the benefits of the digital service
+guidanceCollection.webinars.bulletPoint3 = how to prepare for a digital submission
+guidanceCollection.webinars.linkText2 = HMRC email updates, videos and webinars for tax agents and advisers
 
 
 betaBanner.tag = Beta
